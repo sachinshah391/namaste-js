@@ -1,0 +1,42 @@
+{
+  "name": "yes",
+  "version": "1.0.0",
+  "description": "This is Namaste JS Project",
+  "scripts": {
+    "test": "jest",
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sachinshah391/namaste-js.git"
+  },
+  "author": "Sachin Shah",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sachinshah391/namaste-js/issues"
+  },
+  "homepage": "https://github.com/sachinshah391/namaste-js#readme",
+  "devDependencies": {
+    "@babel/core": "^7.24.7",
+    "parcel": "^2.12.0",
+    "process": "^0.11.10"
+  },
+  "dependencies": {
+    "babel-plugin-transform-remove-console": "^6.9.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

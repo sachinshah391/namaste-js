@@ -1,0 +1,52 @@
+// Production ready work
+
+
+// BUNDLERS -- vite, parcel, Webpack (by default when npx create app is used )
+
+// To initialize the Package manger in our project
+// to manage our all Packages
+// npm init --- it gave us package.json and package-lock.json also it ask some question when we do npm init
+
+
+// when project is created with npx create app --- Use ---> Webpack, babel
+// npm install parcel -------->
+// npm install -D parcel -----> -D/--save-dev means dev dependency ---> dev dependecy means We parcel in our dev env
+
+// ^ ----- Carrot
+// The caret (^) symbol is used to specify compatible versions. It allows for updates that do not break the API. Essentially, it lets you specify that you want to accept patch and minor updates, but not major updates.
+
+
+// ~ --- tilder
+// The tilde (~) symbol is more restrictive than the caret. It allows for patch-level updates, but not minor or major updates.
+
+
+
+
+
+// Package-lock.json
+// It lock the version for packages to "parcel": "2.12.0"  version if package inc to 2.12.1 -- It tells what version out project depends upon
+// do not keep this file in git ignore
+
+
+// npx  --- means execute using npm
+// npx parcel [entry point (index.html)] --- create a server --- localhost server
+// npx parcel index.html --https ---> create a server ---> localhost server on https
+It basically create faster development build of our project and host it on our server
+
+----To make Production build
+----npx parcel build index.html 
+----and it will pust it to dist folder
+----when we are using parcel we don't need to give entry point in package.json----"main": "App.js",
+
+
+
+We can script inside package.json to run these command npx parcel index.html
+--- "start":"parcel index.html" ---> now our command to start server is easy and we can use npm start
+---build command--- "build":"parcel build index.html"
+---npx = npm run basically npx execute
+---npm run start/npm start are same
+
+
+babel plugin to remvoe console.log
+---command---->npm i babel-plugin-transform-remove-console
+---Now create configuratio file .babelrc

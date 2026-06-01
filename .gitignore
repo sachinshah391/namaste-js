@@ -1,0 +1,5 @@
+# anything that we can generate on server will be put inside gitignore
+
+node_modules/
+dist/
+.parcel-cache/
